@@ -27,7 +27,7 @@ I have published over 30 papers at the top international SE/Security conferences
 
 
 # 🔥 News
-- <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉 One paper is accepted by **AAAI**! Congras to Wenhao!
+- <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉 One paper is accepted by **AAAI 2027**! Congras to Wenhao!
 - <span style="color:#B00C00">[*2026.11*]</span> &nbsp;🎉 One paper is accepted by **JoS**! Congras to Zhou!
 - <span style="color:#B00C00">[*2026.11*]</span> &nbsp;🎉 One paper is accepted by **TDSC**!
 - <span style="color:#B00C00">[*2026.06*]</span> &nbsp;🎉 Invited to serve on the Program Committee of [USENIX Security 2027](https://www.usenix.org/conference/usenixsecurity27)!
