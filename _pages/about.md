@@ -21,12 +21,13 @@ I am currently an associate professor (pre-tenure track) at the School of Comput
 # 📚 Research Interest
 I have published over 30 papers at the top international SE/Security conferences (e.g., ICSE, ASE, S&P, USENIX Sec) and journals (e.g., TOSEM, TDSC, CSUR). Currently, I focus on the following research topics:
 - Software Security: Vulnerability Detection (ICSE'24, ASE'24), Localization (ICSE'22, TOSEM'24), Classification (JOS'25, TII'24), Assessment (TSC'25), and Repair (TOSEM'25, ICSE'26)
-- OSS Security: Malicious Package Detection (ASE'24, SEC'25), Security Patch Management (TSC'26)
-- Web Security: Web Application Fuzzing, Taint Analysis (ICSE'23, S&P'23)
-- LLM Security: Jailbreaking, LLM Framework Vulnerability Detection
+- OSS Security: Malicious Package Detection (ASE'24, SEC'25), Security Patch Management (TSC'26, JOS'27)
+- Web Security: Web Application Fuzzing (S&P'23), Taint Analysis (ICSE'23)
+- LLM Security: Jailbreaking (AAAI'27), LLM Framework Vulnerability Detection
 
 
 # 🔥 News
+- <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉 One paper is accepted by **AAAI**! Congras to Wenhao!
 - <span style="color:#B00C00">[*2026.11*]</span> &nbsp;🎉 One paper is accepted by **JoS**! Congras to Zhou!
 - <span style="color:#B00C00">[*2026.11*]</span> &nbsp;🎉 One paper is accepted by **TDSC**!
 - <span style="color:#B00C00">[*2026.06*]</span> &nbsp;🎉 Invited to serve on the Program Committee of [USENIX Security 2027](https://www.usenix.org/conference/usenixsecurity27)!
@@ -40,6 +41,9 @@ I have published over 30 papers at the top international SE/Security conferences
 # 📝 Selected Publications
 💌 <span style="color:#ff00fc">refers to the corresponding author</span>  
 ## Conference
+- `AAAI'27` **DreamGuard: Efficient Runtime Guardrail for LLM Agents via Risk-Aware World Model**. <a class="media" href="" target="_blank"></a>   
+  Wenhao Lin, Chenyu Yu, Xingwei Lin, <span style="color:blue">Sicong Cao</span>💌, Xiang Chen, Lei Xue, Le Yu, Letian Sha, and Chunming Wu.  
+  In *Proceedings of the 41th AAAI Conference on Artificial Intelligence (AAAI)*, February, 2027. (<span style="color:#B00C00">CCF-A</span>)   
 - `ICSE'26` **Well Begun is Half Done: Location-Aware and Trace-Guided Iterative Automated Vulnerability Repair**. <a class="media" href="" target="_blank"></a>   
   Zhenlei Ye, Xiaobing Sun, <span style="color:blue">Sicong Cao</span>💌, Lili Bo, and Bin Li.  
   In *Proceedings of the 48th IEEE/ACM International Conference on Software Engineering (ICSE)*, April, 2026. (<span style="color:#B00C00">CCF-A</span>)  
