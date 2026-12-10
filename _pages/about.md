@@ -27,6 +27,7 @@ I have published over 30 papers at the top international SE/Security conferences
 
 
 # 🔥 News
+- <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉 Two paper are accepted by **SANER 2027**! Congras to Xingwei, Jinxuan!
 - <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉 One paper is accepted by **AAAI 2027**! Congras to Wenhao!
 - <span style="color:#B00C00">[*2026.11*]</span> &nbsp;🎉 One paper is accepted by **JoS**! Congras to Zhou!
 - <span style="color:#B00C00">[*2026.11*]</span> &nbsp;🎉 One paper is accepted by **TDSC**!
