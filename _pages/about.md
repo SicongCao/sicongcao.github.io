@@ -27,6 +27,7 @@ I have published over 30 papers at the top international SE/Security conferences
 
 
 # 🔥 News
+- <span style="color:#B00C00">[*2026.06*]</span> &nbsp;🎉 Invited to serve on the Program Committee of [ASE 2027](https://conf.researchr.org/home/ase-2027)!
 - <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉 Two paper are accepted by **SANER 2027**! Congras to Xingwei, Jinxuan!
 - <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉 One paper is accepted by **AAAI 2027**! Congras to Wenhao!
 - <span style="color:#B00C00">[*2026.11*]</span> &nbsp;🎉 One paper is accepted by **JoS**! Congras to Zhou!
@@ -117,6 +118,7 @@ I have published over 30 papers at the top international SE/Security conferences
 
 # 🎖 Honors and Awards
 - *2026.11*: 🏆Outstanding Doctoral Dissertation Award, JSCS
+- *2026.11*: 🏆3rd Place of The Science & Technology Award‌ (2/7), JSCS
 - *2026.11*: 🏆Youth Science and Technology Award, JSCSA
 - *2026.09*: 🏆Outstanding Doctoral Dissertation Award, ACM Nanjing Chapter
 - *2026.07*: Young Elite Scientists Sponsorship Program, JSAST
@@ -153,6 +155,9 @@ I have published over 30 papers at the top international SE/Security conferences
 - ``CSUR`` [ACM Computing Surveys](https://dl.acm.org/journal/csur)
 
 ## Conference Activities
+- PC Member, ASE 2027
+- PC Member, SEKE 2027
+- PC Member, BlockSys 2027
 - PC Member, EASE 2027 (AI Models / Data Track)
 - PC Member, WWW 2027
 - PC Member, AAAI 2027
