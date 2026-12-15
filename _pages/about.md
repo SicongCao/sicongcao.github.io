@@ -27,6 +27,7 @@ I have published over 30 papers at the top international SE/Security conferences
 
 
 # 🔥 News
+- <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉 One paper is accepted by **TSE**! Congras to Zhenlei!
 - <span style="color:#B00C00">[*2026.06*]</span> &nbsp;🎉 Invited to serve on the Program Committee of [ASE 2027](https://conf.researchr.org/home/ase-2027)!
 - <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉 Two paper are accepted by **SANER 2027**! Congras to Xingwei, Jinxuan!
 - <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉 One paper is accepted by **AAAI 2027**! Congras to Wenhao!
@@ -85,12 +86,15 @@ I have published over 30 papers at the top international SE/Security conferences
   [<span class="video">Video</span>](https://www.youtube.com/watch?v=NS1ZTfOPnDk&t=1085s)    -->
 
 ## Journal
+- `TOSEM'24` **Seeing the Forest and the Trees: Multi-Granularity Vulnerability Cause-Guided Vulnerability Repair with Trace-level Context**. <a class="media" href="" target="_blank"></a>   
+  Zhenlei Ye, Xiaobing Sun, <span style="color:blue">Sicong Cao</span>, Ting Zhang, Lili Bo, Xiaoxue Wu, and Bin Li.  
+  In *IEEE Transactions on Software Engineering*, 2027. (__IF2026: 6__, <span style="color:#B00C00">CCF-A</span>)    
 - `软件学报'27` **基于多智能体协同的安全补丁定位方法**. <a class="media" href="" target="_blank"></a>   
   余舟, <span style="color:blue">曹思聪</span>, 孙小兵.  
   In *软件学报*, 2027. (<span style="color:#B00C00">中文CCF-A</span>)  
 - `TDSC'26` **Lich: Towards Practical Vulnerability Detection with LLM-Assisted Causal Graph Learning**. <a class="media" href="" target="_blank"></a>   
   <span style="color:blue">Sicong Cao</span>, Xiaobing Sun, Le Yu, Liping Han, Mingzhe Hu, Di Wu, Fu Xiao, and Minghui Xue.  
-  In *IEEE Transactions on Dependable and Secure Computing*, 2026. (__IF2026: 6.8__, <span style="color:#B00C00">CCF-A</span>)    
+  In *IEEE Transactions on Dependable and Secure Computing*, 2027. (__IF2026: 6.8__, <span style="color:#B00C00">CCF-A</span>)    
 - `TSC'26` **Code Language Models for Security Patch Management: How Far Are We?** <a class="media" href="" target="_blank"></a>   
   Xingwei Lin, <span style="color:blue">Sicong Cao</span>💌, Le Yu, Xiaobing Sun, Fu Xiao, Lei Xue, Chunming Wu, Kui Ren, and David Lo.  
   In *IEEE Transactions on Service Computing*, 2025. (__IF2025: 5.8__, <span style="color:#B00C00">CCF-A</span>)  
