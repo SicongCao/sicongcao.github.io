@@ -97,7 +97,7 @@ I have published over 30 papers at the top international SE/Security conferences
   In *IEEE Transactions on Dependable and Secure Computing*, 2027. (__IF2026: 6.8__, <span style="color:#B00C00">CCF-A</span>)    
 - `TSC'26` **Code Language Models for Security Patch Management: How Far Are We?** <a class="media" href="" target="_blank"></a>   
   Xingwei Lin, <span style="color:blue">Sicong Cao</span>💌, Le Yu, Xiaobing Sun, Fu Xiao, Lei Xue, Chunming Wu, Kui Ren, and David Lo.  
-  In *IEEE Transactions on Service Computing*, 2025. (__IF2025: 5.8__, <span style="color:#B00C00">CCF-A</span>)  
+  In *IEEE Transactions on Service Computing*, 2026. (__IF2025: 5.8__, <span style="color:#B00C00">CCF-A</span>)  
 - `TSC'25` **KG4VA: Constructing Vulnerability Knowledge Graph for Software Vulnerability Assessment**. <a class="media" href="" target="_blank"></a>   
   Zhenlei Ye, Xiaobing Sun, Lili Bo, <span style="color:blue">Sicong Cao</span>, Xiaoxue Ren, Lianyong Qi, and Jiale Zhang.  
   In *IEEE Transactions on Service Computing*, 2025. (__IF2025: 5.8__, <span style="color:#B00C00">CCF-A</span>)  
